@@ -1,0 +1,60 @@
+.playing-card {
+  width: 150px;
+  height: 220px;
+  background-color: #ffffff;
+  border: 1px solid #9a9a9a;
+  border-radius: 12px;
+  position: relative;
+  font-family: 'Courier New', Courier, monospace;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.corner {
+    color: black;
+  position: absolute;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.top-left {
+  top: 10px;
+  left: 10px;
+  text-align: left;
+}
+
+.bottom-right {
+    color: black;
+  bottom: 10px;
+  right: 10px;
+  text-align: right;
+  transform: rotate(180deg);
+}
+
+.player-name {
+    color: black;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1rem;
+  font-weight: bold;
+}
+.red-suit {
+  color: red;
+}
+
+@keyframes flicker {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+  50% {
+    opacity: 0.8;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+  }
+}
+
+.flicker {
+  animation: flicker 1s infinite;
+}

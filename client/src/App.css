@@ -1,0 +1,199 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  background: url("../public/images/background.jpg");
+}
+
+.game-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.players-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.player-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  width: 200px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+.room-join {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.room-join input {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.card-image {
+  width: 80px;
+  height: auto;
+  margin: 4px;
+  border-radius: 6px;
+}
+
+.name-input {
+  border: #adadad !important;
+  border-radius: 0px !important;
+  background-color: #303030 !important;
+  color: #fff !important;
+  font-family: 'Courier New', Courier, monospace;
+
+}
+
+.name-input:hover {
+  background-color: #514f4f !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  outline: none !important;
+
+}
+
+.name-input::placeholder {
+  color: #f9f9f9 !important;
+  opacity: 1;
+}
+
+
+.button-create {
+  font-family: 'Courier New', Courier, monospace !important;
+  border: 0px !important;
+  border-radius: 0px !important;
+  background-color: #6a2424 !important;
+}
+
+.button-join {
+  font-family: 'Courier New', Courier, monospace !important;
+  border: 0px !important;
+  border-radius: 0px !important;
+  background-color: #224232 !important;
+}
+
+.button-create {
+  font-family: 'Courier New', Courier, monospace !important;
+  border: 0px !important;
+  border-radius: 0px !important;
+  background-color: #6a2424 !important;
+  color: white !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.button-create:hover,
+.button-create:focus {
+  background-color: #8b2f2f !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  outline: none !important;
+}
+
+.button-join:hover,
+.button-join:focus {
+  background-color: #275c41 !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  outline: none !important;
+}
+
+.room-waiting {
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+}
+
+.logo-title {
+  font-family: 'CustomFont', cursive;
+  font-size: 4rem;
+  color: #fff;
+  text-shadow: 0 0 10px #ffd700, 0 0 20px #ffa500;
+  animation: glow 2s ease-in-out infinite alternate, slideDown 1s ease-out;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #ffbf00, 0 0 10px #ff9f00;
+  }
+  to {
+    text-shadow: 0 0 20px #ffd700, 0 0 30px #ffa500;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rules-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 1.5rem;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  padding: 0;
+  z-index: 1000;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+
+
+.rules-button:hover{
+  transform: scale(1.5);
+  transition: 0.3s ease;
+}
+
+.rules-button {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 5px rgba(255, 255, 255, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(255, 255, 255, 1); }
+  100% { box-shadow: 0 0 5px rgba(255, 255, 255, 0.2); }
+}
+
+.music-toggle-button {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  z-index: 1000;
+}
